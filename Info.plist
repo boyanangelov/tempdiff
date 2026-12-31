@@ -12,5 +12,6 @@
     <key>LSUIElement</key><true/>
     <key>NSLocationUsageDescription</key><string>Used to fetch the temperature for where you are.</string>
     <key>NSLocationWhenInUseUsageDescription</key><string>Used to fetch the temperature for where you are.</string>
+  <key>CFBundleIconFile</key><string>AppIcon</string>
 </dict>
 </plist>
